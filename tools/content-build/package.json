@@ -8,7 +8,7 @@
     "@powr/content": "workspace:*",
     "@powr/domain": "workspace:*",
     "@powr/rules": "workspace:*",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "yaml": "2.9.1"
   }
 }
