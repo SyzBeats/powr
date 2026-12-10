@@ -42,15 +42,15 @@
     "verify": "pnpm lint && pnpm format:check && pnpm tokens:check && pnpm knip && pnpm i18n:check && pnpm typecheck && pnpm test && pnpm build && pnpm licence && pnpm size && pnpm e2e"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "eslint-plugin-lingui": "0.16.0",
     "fast-check": "4.11.0",
-    "knip": "6.48.0",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
-    "oxlint-tsgolint": "7.0.2008",
+    "knip": "6.53.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "oxlint-tsgolint": "7.0.2009",
     "typescript": "7.0.2",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=26.0.0"
