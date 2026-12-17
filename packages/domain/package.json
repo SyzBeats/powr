@@ -26,7 +26,7 @@
     "./warmup": "./src/warmup/index.ts"
   },
   "dependencies": {
-    "temporal-polyfill": "1.0.8"
+    "temporal-polyfill": "1.0.9"
   },
   "devDependencies": {
     "fast-check": "4.11.0"
